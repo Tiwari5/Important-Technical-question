@@ -1,0 +1,61 @@
+
+
+
+3. Factorial question
+Ans. x=lenge user se
+    totalFactorial=1
+    if(x<=0){
+    sop(non factorial no.)
+    }else{
+    for(i=2; i<=x; i++){
+    totalFactorial *= i;
+    }
+    sop(totalFactorial);
+    }
+
+ 4.  Fibonacci series
+ Ans. yeh kya hota h ki jaise hmare pass do number h 0 and 1 toh  Fibonacci series kehte h ki first do no. ka sum karne par third no. ayega aur phir second aur third
+ no. ka sum karne par forth no. ayega same again and again  yehi  Fibonacci serie hota h
+ ex.  : 0 1 1 2 3 5 8 13 21 ...
+ explanation :  0+1 = 1
+                1+1 = 2
+                1+2 = 3
+                2+3 = 5
+                3+5 = 8
+
+   coding me :
+       int a = 0, b=1;
+       int c;
+       ek for loop chalega jisme (i=1; i<=20; i++){
+       c=a+b hoga aur c ko print karenge jo a ur b ko add karne pe aya
+       par aab yeh h ko jo bhi  Fibonacci series me hota h last ke ek no. pehle aur last ka sum next no. aata h toh uske liye mujhe
+       a=b karna hoga tabhi toh joh b ka value h woh a me jayega
+       aur b=c karna hoga tabhi toh c ka value b me jayega then
+       after a+b get c
+       }
+
+ 5. Reverse number
+ Ans.1. jaise maine ek number user se liya num.
+     2. hum ek variable banayenge rev = 0;
+     3. while  loop laga kar {check karenge num != 0 hona chanhiye
+     4. rev*10 + num %10 iss yeh hoga ki jasie pehle rev = 0 h toh woh par rev*10 = 0 ho jayega aur yaha modulo last num de denga aur
+     isko hum rev me store kra denge
+     5.   phir num/10 isse last wala value hat jayega jo rev me store ho gya h
+     }
+     6. loop ke bahar usko print kar denge
+     ex: num=728 , rev=0;
+        while(728 !=0){
+       step 1:  rev= rev(0)*10 + 728%10;
+         rev = 0 + 8; yaha 8 store ho gya
+         728/10;
+         step 2: rev = rev(8)*10 + 72%10;
+         rev= 80 + 2;
+         72/10;
+
+         step 3: same jaisa upper hua h
+        }
+
+ 6. Palindrome Number
+ Ans .  means aisa number jisko reverse karne par woh same number aye jaisa example: 121 ko reverse karenge toh 121 hi ayega
+ iska code ka logic bhi same rahega bs uss original number ko ek new variable temp me store kar lena baki jaisa reverse number wala h bas last me jo rev number milega usko store variable jisme original  number temp se match
+ kara denge aur lambad expression ka use karnge ki agar equal h toh palindrome ya nahi.
