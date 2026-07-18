@@ -1,9 +1,12 @@
+//Max Sum Subarray of size K
+
 import java.util.Scanner;
 
 public class maxSubarraySum {
 
     public int subArray(){
         Scanner sc = new Scanner(System.in);
+        // yeh isliye kiye h jisse user se input le sake.
         int m = sc.nextInt();
         int[] arr = new int[m];
         for(int i=0; i<m; i++){
