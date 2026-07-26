@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//3. Reverse a number (Example: 123 → 321)
 public class ReverseNumber {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);

@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//5. Find factorial of a number
 public class Factorial {
     public  int main() {
         Scanner sc = new Scanner(System.in);

@@ -1,4 +1,5 @@
 import java.util.Scanner;
+//10. Find sum of digits of a number
 
 public class SumOfDigits {
    public static void main(String[] args){

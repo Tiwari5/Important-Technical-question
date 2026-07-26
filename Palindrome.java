@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//4. Check if number is Palindrome (121 → yes)
 public class Palindrome {
     public static void main (String [] args){
         Scanner sc= new Scanner(System.in);
